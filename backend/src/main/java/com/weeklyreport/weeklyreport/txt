@@ -1,0 +1,22 @@
+
+Response body
+Download
+{
+  "email": "ro@gmail.com",
+  "fullName": "ro",
+  "role": "ROLE_TEAM_MEMBER",
+  "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJyb0BnbWFpbC5jb20iLCJyb2xlIjoiUk9MRV9URUFNX01FTUJFUiIsImlhdCI6MTc4MzQ5Mzg2NCwiZXhwIjoxNzgzNTgwMjY0fQ.Sn9auBLl_4GfQ1T3GdkiwqlHjok9oSXGZ75Mq5EkRe5zqXvRgHIVtLXPv7nLcpB9",
+  "userId": 1
+}
+
+
+
+Response body
+Download
+{
+  "email": "nimal@gmail.com",
+  "fullName": "Nimal",
+  "role": "ROLE_MANAGER",
+  "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJuaW1hbEBnbWFpbC5jb20iLCJyb2xlIjoiUk9MRV9NQU5BR0VSIiwiaWF0IjoxNzgzNDk0MzQ5LCJleHAiOjE3ODM1ODA3NDl9.aKxb40YUYQ5PG4MX55H_v3mWS6kB4zwZwuwrQeK1oAnvD7vRSYx6JuHu6VL-U1UM",
+  "userId": 2
+}

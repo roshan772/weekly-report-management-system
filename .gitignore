@@ -1,0 +1,17 @@
+# Spring Boot secrets
+backend/src/main/resources/application.properties
+*.class
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment files
+.env
+
+# Logs
+*.log
